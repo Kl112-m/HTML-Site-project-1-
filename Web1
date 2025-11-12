@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My_Restaurant_Web.html</title>
+      <style>
+          * {
+        margin: 0;
+        padding: 0;
+      }
+
+      li {
+        display: inline;
+      }
+
+      hr {
+        width: 95%;
+        margin: auto;
+      }
+      </style>
+</head>
+<body>
+<header align ="center">
+  <h1>Ristirorante del'toro</h1>
+    <nav>
+        <ul>
+            <li><a href="#Menu">Menu</a></li>
+            <li><a href="#Order">Order form</a></li>
+            <li><a href="#Contact">Contact us!</a></li>
+        </ul>
+    </nav>
+</header>
+<br><br>
+<main>
+<section id="#menu">
+    <h1>Menu</h1>
+    <Article>
+        <figure>
+            <img style="width: 150px;" src="https://www.inspiredtaste.net/wp-content/uploads/2025/07/Pancake-Recipe-1.jpg">
+            <h3>Pancake</h3>
+            <P>Normal: 2 Dollars</P>
+            <p>Large: 3 Dollars</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        </figure>
+    </Article>
+    <br><br>
+    <article>
+        <figure>
+        <img style="width: 150px;" src="https://www.womansworld.com/wp-content/uploads/2023/01/Sunny-side-up-eggs-with-bacon.jpg?quality=86&strip=all">
+        <h3>Sunny-side with bacon</h3>
+        <p>2 Dollars</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        </figure>
+    </article>
+    <br><br>
+    <article>
+        <figure>
+            <img style="width: 150px;" src="https://www.watermelon.org/wp-content/uploads/2023/02/Sandwich_2023.jpg">
+            <h3>Sandwich</h3>
+            <p>1,5 Dollars</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        </figure>
+    </article>
+    <br><br>
+</section>
+<br><br>
+<section id="#Order">
+    <h1>Place your order</h1>
+    <br>
+    <form>
+        <label>Pancake</label><input type="checkbox"/><br>
+        <input type="radio">Normal <input type="radio">Large<br>
+        Amount:<input type="number" min="0" max="42">
+        <br><br>
+        <label>Sunny-side with bacon</label><input type="checkbox"/><br>
+        Amount:<input type="number" min="0" max="42">
+        <br><br>
+        <label>Sandwich</label><input type="checkbox"/><br>
+        Amount:<input type="number" min="0" max="42">
+        <br><br>
+        <label for="Notes">Additional Notes:</label><br>
+        <textarea id="Notes" placeholder="Write here" rows="7" cols="42" ></textarea>
+        <br><br>
+        <input type="submit">
+    </form>
+</section>
+</main>
+<br><br>
+<footer>
+<section id="Contact">
+<a href="mailto:LoL@gmail.com">Contact us!</a>
+<br><br>
+<p>Made with love by Yogurt112 2025</p>
+</section>
+</footer>
+</body>
+</html>
